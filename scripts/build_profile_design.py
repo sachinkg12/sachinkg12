@@ -20,6 +20,7 @@ MONO = 'IBM Plex Mono'
 INK, MUTED, LINE = THEME['ink'], THEME['slate'], THEME['border']
 WHITE, SOFT = THEME['base'], THEME['mist']
 LEAF, YELLOW, FOREST = THEME['leaf'], THEME['accent'], THEME['primary']
+PAPER_COUNT = len(json.loads((out / 'papers.json').read_text())['papers'])
 ART = 'data:image/webp;base64,' + base64.b64encode((out / 'desk-illustration.webp').read_bytes()).decode('ascii')
 
 
@@ -87,21 +88,21 @@ mobile += f'<image x="38" y="342" width="530" height="353.33" href="{ART}" prese
 save('cover-mobile.svg', 600, 672, 'Hello! I’m Sachin Gupta — Reliable platforms. Trustworthy AI.', mobile)
 
 strip = ''
-for x, value, label in [(0, '15+', 'YEARS IN ENGINEERING'), (408, '9', 'ACCEPTED RESEARCH PAPERS'), (816, 'eBay', 'MONETIZATION')]:
+for x, value, label in [(0, '15+', 'YEARS IN ENGINEERING'), (408, str(PAPER_COUNT), 'RESEARCH PAPERS'), (816, 'eBay', 'MONETIZATION')]:
     strip += rect(x+1, 1, 382, 109, radius=14)
     strip += text(x+25, 54, value, 37, weight=500)
     strip += text(x+25, 85, label, 13, MUTED, family=MONO)
-save('credentials.svg', 1200, 112, '15+ years in engineering. 9 accepted research papers. eBay Monetization.', strip)
+save('credentials.svg', 1200, 112, f'15+ years in engineering. {PAPER_COUNT} accepted or published research papers. eBay Monetization.', strip)
 
 mobile = ''
-for x, value, label in [(0, '15+', 'YEARS ENGINEERING'), (310, '9', 'ACCEPTED PAPERS')]:
+for x, value, label in [(0, '15+', 'YEARS ENGINEERING'), (310, str(PAPER_COUNT), 'RESEARCH PAPERS')]:
     mobile += rect(x+1, 1, 288, 115, radius=14)
     mobile += text(x+24, 56, value, 44, weight=500)
     mobile += text(x+24, 89, label, 15, MUTED, family=MONO)
 mobile += rect(1, 128, 598, 81, radius=14)
 mobile += text(24, 180, 'eBay', 33, weight=500)
 mobile += text(147, 177, 'Monetization', 20, MUTED)
-save('credentials-mobile.svg', 600, 210, '15+ years engineering. 9 accepted papers. eBay Monetization.', mobile)
+save('credentials-mobile.svg', 600, 210, f'15+ years engineering. {PAPER_COUNT} accepted or published papers. eBay Monetization.', mobile)
 
 # All four original destinations remain clickable in the native README.
 for key, label in [('website', 'My website'), ('sessionize', 'Sessionize'), ('scholar', 'Google Scholar'), ('linkedin', 'LinkedIn')]:

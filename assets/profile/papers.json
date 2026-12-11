@@ -1,18 +1,63 @@
 {
-  "as_of": "2026-11-06",
+  "as_of": "2026-12-11",
   "papers": [
+    {
+      "name": "HeapLens \u00b7 ICSE SEIP",
+      "title": "Reusing the Engine, Reengineering the Integration: Lessons from a Heap Analyzer",
+      "venue": "IEEE/ACM International Conference on Software Engineering \u00b7 Software Engineering in Practice (SEIP)",
+      "track": "Experience report",
+      "status": "accepted",
+      "paper_url": "https://conf.researchr.org/track/icse-2027/icse-2027-seip",
+      "code_url": "https://github.com/sachinkg12/heaplens",
+      "category": "Developer tooling",
+      "focus": "Lessons from reusing HeapLens's Rust heap-analysis engine across editors and command-line/browser interfaces, including resource trade-offs and independent correctness checks.",
+      "display_venue": "ICSE 2027 \u00b7 Software Engineering in Practice (SEIP)",
+      "display_track": "Experience report",
+      "link_label": "Conference & track",
+      "logo": "assets/profile/venues/icse-2027.png",
+      "banner_venue": "ICSE 2027",
+      "banner_project": "HeapLens",
+      "banner_logos": [
+        "assets/profile/venues/icse-2027.png"
+      ]
+    },
+    {
+      "name": "IncidentLens",
+      "title": "IncidentLens: How Case Selection Affects Probability Calibration",
+      "venue": "First International Conference on Transformative Applied Informatics and Mixed-Methods Analytics",
+      "track": "Conference paper",
+      "status": "accepted",
+      "paper_url": "https://www.taimma-conf.org/",
+      "code_url": "",
+      "category": "Probability calibration",
+      "focus": "Studies how case selection changes probability-calibration results in event-log forecasting, including when unadjusted forecasts perform better.",
+      "display_venue": "TAIMMA 2027",
+      "display_track": "Conference paper",
+      "link_label": "Conference information",
+      "logo": "assets/profile/venues/taimma-2027.jpg",
+      "banner_venue": "TAIMMA 2027",
+      "banner_project": "IncidentLens",
+      "banner_logos": [
+        "assets/profile/venues/taimma-2027.jpg"
+      ]
+    },
     {
       "name": "HeapLens",
       "title": "HeapLens: An IDE-Integrated Tool for Heap Dump Analysis with In-Editor Source Bridging and LLM-Assisted Diagnosis",
       "venue": "ACM SIGPLAN SPLASH 2026",
-      "track": "Joint SPLASH/ISSTA Tool Demonstrations · SPLASH Companion proceedings",
+      "track": "Joint SPLASH/ISSTA Tool Demonstrations \u00b7 SPLASH Companion proceedings",
       "status": "published",
       "paper_url": "https://dl.acm.org/doi/10.1145/3837729.3840479",
       "code_url": "https://github.com/sachinkg12/heaplens",
       "category": "JVM developer tooling",
       "focus": "IDE-integrated heap analysis, source bridging, and assisted diagnosis",
       "display_venue": "SPLASH 2026",
-      "display_track": "Companion · Tool Demonstrations"
+      "display_track": "Companion \u00b7 Tool Demonstrations",
+      "banner_venue": "SPLASH / ISSTA 2026",
+      "banner_project": "HeapLens",
+      "banner_logos": [
+        "assets/profile/venues/splash-issta-2026.png"
+      ]
     },
     {
       "name": "AgentTrustCI",
@@ -25,7 +70,12 @@
       "category": "Agent assurance",
       "focus": "Policy, grounding, and tool-trajectory regression tests for Java agents",
       "display_venue": "IEEE ICCA 2026",
-      "display_track": "Industrial Track"
+      "display_track": "Industrial Track",
+      "banner_venue": "IEEE ICCA 2026",
+      "banner_project": "AgentTrustCI",
+      "banner_logos": [
+        "assets/profile/venues/icca-2026.png"
+      ]
     },
     {
       "name": "ToolContractGate",
@@ -38,72 +88,107 @@
       "category": "Tool contracts",
       "focus": "Versioned contracts for drift-safe agent tool invocation",
       "display_venue": "IEEE ICCA 2026",
-      "display_track": "Industrial Track"
+      "display_track": "Industrial Track",
+      "banner_venue": "IEEE ICCA 2026",
+      "banner_project": "ToolContractGate",
+      "banner_logos": [
+        "assets/profile/venues/icca-2026.png"
+      ]
     },
     {
       "name": "ScamShield / SMS audit",
       "title": "Default Zero-Shot LLM APIs Over-Flag Indian Financial SMS: A Policy-Aligned Benchmark and Template-Level Pre-Deployment Audit",
-      "venue": "GroundLM 2026 · EMNLP 2026 workshop",
-      "track": "Research paper · GroundLM workshop proceedings",
+      "venue": "GroundLM 2026 \u00b7 EMNLP 2026 workshop",
+      "track": "Research paper \u00b7 GroundLM workshop proceedings",
       "status": "published",
       "paper_url": "https://aclanthology.org/2026.groundlm-1.79/",
       "code_url": "",
       "category": "SMS evaluation",
       "focus": "Policy-aligned evaluation of false positives in Indian financial SMS",
       "display_venue": "EMNLP 2026",
-      "display_track": "GroundLM workshop"
+      "display_track": "GroundLM workshop",
+      "banner_venue": "EMNLP 2026 \u00b7 GroundLM",
+      "banner_project": "ScamShield / SMS audit",
+      "banner_logos": [
+        "assets/profile/venues/emnlp_logo.png",
+        "assets/profile/venues/groundlm_logo.png"
+      ]
     },
     {
       "name": "SlideSherlock",
       "title": "Evidence-Indexed Slide Narration With Heuristic Checks and Template Fallback",
-      "venue": "GroundLM 2026 · EMNLP 2026 workshop",
-      "track": "Research paper · GroundLM workshop proceedings",
+      "venue": "GroundLM 2026 \u00b7 EMNLP 2026 workshop",
+      "track": "Research paper \u00b7 GroundLM workshop proceedings",
       "status": "published",
       "paper_url": "https://aclanthology.org/2026.groundlm-1.78/",
       "code_url": "",
       "category": "Grounded narration",
       "focus": "Evidence-indexed narration with heuristic checks and template fallback",
       "display_venue": "EMNLP 2026",
-      "display_track": "GroundLM workshop"
+      "display_track": "GroundLM workshop",
+      "banner_venue": "EMNLP 2026 \u00b7 GroundLM",
+      "banner_project": "SlideSherlock",
+      "banner_logos": [
+        "assets/profile/venues/emnlp_logo.png",
+        "assets/profile/venues/groundlm_logo.png"
+      ]
     },
     {
       "name": "VERITYGATE",
       "title": "VERITYGATE: A Four-Gate Schema-Level Faithfulness Framework and Paired Benchmark for Grounded LLM Narrations over Structured Evidence",
-      "venue": "GroundLM 2026 · EMNLP 2026 workshop",
-      "track": "Research paper · GroundLM workshop proceedings",
+      "venue": "GroundLM 2026 \u00b7 EMNLP 2026 workshop",
+      "track": "Research paper \u00b7 GroundLM workshop proceedings",
       "status": "published",
       "paper_url": "https://aclanthology.org/2026.groundlm-1.5/",
       "code_url": "https://github.com/sachinkg12/yukti/releases/tag/veritygate-groundlm-2026-v1.0.0",
       "category": "Faithfulness",
       "focus": "Schema-level faithfulness checks over structured evidence",
       "display_venue": "EMNLP 2026",
-      "display_track": "GroundLM workshop"
+      "display_track": "GroundLM workshop",
+      "banner_venue": "EMNLP 2026 \u00b7 GroundLM",
+      "banner_project": "VERITYGATE",
+      "banner_logos": [
+        "assets/profile/venues/emnlp_logo.png",
+        "assets/profile/venues/groundlm_logo.png"
+      ]
     },
     {
       "name": "TRACE",
       "title": "TRACE: Target-Aware Retrieval, Attributed Evidence, and Contract-Constrained Extraction for LitTraceQA",
-      "venue": "GroundLM 2026 · EMNLP 2026 workshop",
-      "track": "LitTraceQA shared-task system paper · GroundLM workshop proceedings",
+      "venue": "GroundLM 2026 \u00b7 EMNLP 2026 workshop",
+      "track": "LitTraceQA shared-task system paper \u00b7 GroundLM workshop proceedings",
       "status": "published",
       "paper_url": "https://aclanthology.org/2026.groundlm-1.86/",
       "code_url": "",
       "category": "Evidence retrieval",
       "focus": "Target-aware retrieval and contract-constrained extraction for LitTraceQA",
       "display_venue": "EMNLP 2026",
-      "display_track": "GroundLM workshop · Shared task"
+      "display_track": "GroundLM workshop \u00b7 Shared task",
+      "banner_venue": "EMNLP 2026 \u00b7 GroundLM",
+      "banner_project": "TRACE",
+      "banner_logos": [
+        "assets/profile/venues/emnlp_logo.png",
+        "assets/profile/venues/groundlm_logo.png"
+      ]
     },
     {
       "name": "EVICALC",
       "title": "Evidence First, Arithmetic Second: A System Report and Failure Analysis for DOCSEM",
-      "venue": "DocInsights 2026 · EMNLP 2026 workshop",
-      "track": "DocSem shared-task system report · DocInsights workshop proceedings",
+      "venue": "DocInsights 2026 \u00b7 EMNLP 2026 workshop",
+      "track": "DocSem shared-task system report \u00b7 DocInsights workshop proceedings",
       "status": "published",
       "paper_url": "https://aclanthology.org/2026.docinsights-1.32/",
       "code_url": "",
       "category": "Document reasoning",
       "focus": "Evidence extraction and arithmetic for the DocSem shared task",
       "display_venue": "EMNLP 2026",
-      "display_track": "DocInsights workshop · Shared task"
+      "display_track": "DocInsights workshop \u00b7 Shared task",
+      "banner_venue": "EMNLP 2026 \u00b7 DocInsights",
+      "banner_project": "EVICALC",
+      "banner_logos": [
+        "assets/profile/venues/emnlp_logo.png",
+        "assets/profile/venues/docinsights-2026.png"
+      ]
     },
     {
       "name": "RouteGuard",
@@ -116,7 +201,12 @@
       "category": "Selective classification",
       "focus": "Cost-aware abstention for LLM-based IT ticket classification",
       "display_venue": "IEEE ICTAI 2026",
-      "display_track": "Full paper"
+      "display_track": "Full paper",
+      "banner_venue": "IEEE ICTAI 2026",
+      "banner_project": "RouteGuard",
+      "banner_logos": [
+        "assets/profile/venues/ictai-2026.png"
+      ]
     }
   ]
 }

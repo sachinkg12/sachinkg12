@@ -5,8 +5,8 @@ All links remain real HTML anchors in README.md; each image has a complete
 accessible label. Research and project descriptions come from the existing record.
 """
 from html import escape
-import json,re
-from profile_graphics import ROOT,OUT,text,rect,paragraph,pill,save,INK,MUTED,LINE,WHITE,LEAF,YELLOW,FOREST,MONO
+import json,re,base64
+from profile_graphics import ROOT,OUT,text,rect,paragraph,pill,save,INK,MUTED,LINE,WHITE,LEAF,YELLOW,FOREST,MONO,measure
 
 
 def picture(name, alt, url=None):
@@ -32,30 +32,53 @@ def replace_section(source, marker, content, table=False):
     return source.replace(heading,heading+'\n'+block+'\n',1)
 
 
-def research_row(p,index,mobile=False):
-    venue=p['display_venue']+' · '+p['display_track'].replace(' · ',' · ')
+def research_row(p,index,mobile=False,style=None):
+    """One conference-first card for each paper, using the same layout throughout."""
+    style=style or {}
+    banner_fill=style.get('background',FOREST)
+    venue_ink=style.get('venue',YELLOW)
+    project_ink=style.get('project',WHITE)
+    logos=p.get('banner_logos',[]) if style.get('logos') else []
+    width=600 if mobile else 1200
+    margin=28 if mobile else 36
+    inner=width-2*margin
+    venue=p.get('banner_venue',p['display_venue'])
+    project=p.get('banner_project',p['name'])
     status=p['status'].title()
-    if mobile:
-        desc,bottom=paragraph(26,135,p['focus'],548,29,40)
-        venue_text,venue_bottom=paragraph(26,bottom+42,venue,548,26,34)
-        footer=venue_bottom+28
-        height=footer+72
-        body=rect(1,1,598,height-2,radius=18)
-        body+=text(26,37,p['category'],19,MUTED)
-        body+=text(25,91,p['name'],39,weight=600,family='Arial')
-        body+=desc+venue_text
-        body+=pill(26,footer,status,143,38,'#f3f7ed' if status=='Published' else WHITE,FOREST if status=='Published' else INK,'#cad8c5' if status=='Published' else LINE,22)
-        body+=pill(367,footer-2,'Read paper' if status=='Published' else 'Read arXiv',207,42,INK,WHITE,INK,26)
-        return 600,height,body
-    height=190
-    body=rect(1,1,1198,height-2,radius=18)
-    body+=text(28,31,p['category'],16,MUTED)
-    body+=text(27,75,p['name'],34,weight=600,family='Arial')
-    desc,_=paragraph(28,113,p['focus'],790,23,30)
-    body+=desc+text(28,168,venue,18,MUTED)
-    body+=pill(935,31,status,205,34,'#f3f7ed' if status=='Published' else WHITE,FOREST if status=='Published' else INK,'#cad8c5' if status=='Published' else LINE,17)
-    body+=pill(935,108,'Read paper' if status=='Published' else 'Read arXiv',205,43,INK,WHITE,INK,21)
-    return 1200,height,body
+    action=p.get('link_label', 'Read paper' if status=='Published' else 'Read arXiv')
+    text_width=inner if mobile or not logos else 650
+    logo_offset=156 if mobile and logos else 0
+    venue_size=22 if mobile else 24
+    venue_svg,venue_bottom=paragraph(margin,43+logo_offset,venue,text_width,venue_size,32,venue_ink,500,MONO)
+    project_size=min(53 if mobile else 66,(53 if mobile else 66)*text_width/measure(project,53 if mobile else 66,600,'Arial'))
+    project_y=venue_bottom+(78 if mobile else 91)
+    banner_height=project_y+42
+    title_size=26 if mobile else 28
+    title_svg,title_bottom=paragraph(margin,banner_height+47,p['title'],inner,title_size,36,INK,600)
+    desc_size=25 if mobile else 23
+    desc_svg,desc_bottom=paragraph(margin,title_bottom+48,p['focus'],inner,desc_size,34,MUTED)
+    venue_line=p['display_venue']+' · '+p['display_track']
+    metadata,meta_bottom=paragraph(margin,desc_bottom+45,venue_line,inner,20 if mobile else 19,28,MUTED)
+    footer=meta_bottom+28
+    height=footer+82
+    body=rect(1,1,width-2,height-2,WHITE,LINE,20)
+    body+=f'<path d="M21 1H{width-21}Q{width-1} 1 {width-1} 21V{banner_height}H1V21Q1 1 21 1Z" fill="{banner_fill}"/>'
+    if logos:
+        lx,ly,lw,lh=(margin,18,inner,124) if mobile else (760,22,width-796,banner_height-44)
+        body+=rect(lx,ly,lw,lh,WHITE,WHITE,12)
+        slot=lw/len(logos)
+        for li,filename in enumerate(logos):
+            logo=ROOT/filename
+            mime='image/jpeg' if logo.suffix.lower() in ['.jpg','.jpeg'] else 'image/png'
+            uri='data:'+mime+';base64,'+base64.b64encode(logo.read_bytes()).decode()
+            body+=f'<image x="{lx+li*slot+12}" y="{ly+10}" width="{slot-24}" height="{lh-20}" href="{uri}" preserveAspectRatio="xMidYMid meet"/>'
+    body+=venue_svg+text(margin,project_y,project,project_size,project_ink,600,'Arial')
+    body+=title_svg+desc_svg+metadata
+    body+=pill(margin,footer,status,145,40,'#f3f7ed' if status=='Published' else WHITE,FOREST if status=='Published' else INK,'#cad8c5' if status=='Published' else LINE,20)
+    action_width=267 if mobile else 275
+    action_size=min(22,22*(action_width-28)/measure(action,22))
+    body+=pill(width-margin-action_width,footer,action,action_width,40,INK,WHITE,INK,action_size)
+    return width,height,body
 
 
 def project_row(p,index,mobile=False):
@@ -100,12 +123,14 @@ def build():
     projects=json.loads((OUT/'projects.json').read_text())
     services=json.loads((OUT/'reviewing.json').read_text())
     keynote=json.loads((OUT/'keynote.json').read_text())
+    style_path=OUT/'paper-card-style.json'
+    paper_style=json.loads(style_path.read_text()) if style_path.exists() else {}
     research=[]
     for i,p in enumerate(papers):
         name=f'research/paper-{i+1:02d}'
-        alt=f"{p['name']} — {p['category']}. {p['focus']}. {p['display_venue']} · {p['display_track']}. {p['status'].title()}. Read paper."
+        alt=f"{p.get('banner_venue',p['display_venue'])} · {p.get('banner_project',p['name'])}. {p['title']}. {p['status'].title()}. {p['focus']}"
         for mobile in [False,True]:
-            width,height,body=research_row(p,i,mobile)
+            width,height,body=research_row(p,i,mobile,paper_style)
             save(name+('-mobile' if mobile else '')+'.svg',width,height,alt,body)
         research.append(picture(name,alt,p['paper_url']))
     project_cards=[]

@@ -5,12 +5,12 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/profile/credentials-mobile.svg" />
-  <img src="./assets/profile/credentials.svg" width="100%" alt="15+ years in engineering · 9 accepted research papers · eBay Monetization" />
+  <img src="./assets/profile/credentials.svg" width="100%" alt="15+ years in engineering · 11 accepted or published research papers · eBay Monetization" />
 </picture>
 
 I'm a **Member of Technical Staff 2 in eBay Monetization**, based in San Jose, California. Over **15+ years**, I've built and modernized systems across financial services, healthcare, and enterprise software — environments where correctness, reliability, and operational judgment matter.
 
-My work spans production engineering, applied research, open-source tools, and technical education. I have **9 accepted papers**, speak at engineering conferences, and publish practical explanations and interactive visualizers on **[guptasachinn.com](https://www.guptasachinn.com/)**. I’m also a **[keynote speaker at SCIS 2026](https://scrs.in/conference/scis2026/speaker/talk/23367)** (November 21–22, 2026).
+My work spans production engineering, applied research, open-source tools, and technical education. I have **11 accepted or published papers**, speak at engineering conferences, and publish practical explanations and interactive visualizers on **[guptasachinn.com](https://www.guptasachinn.com/)**. I’m also a **[keynote speaker at SCIS 2026](https://scrs.in/conference/scis2026/speaker/talk/23367)** (November 21–22, 2026).
 
 <p align="left">
   <a href="https://www.guptasachinn.com/"><img src="./assets/profile/link-website.svg" width="210" height="39" alt="Explore my website" /></a>
@@ -35,35 +35,40 @@ Earlier, at **Tata Consultancy Services**, I built systems for **Walgreens** acr
 
 [More about my work and career](https://www.guptasachinn.com/about)
 
-<!-- heading:research-9-accepted-papers:start -->
 <a name="research-9-accepted-papers"></a>
-<h3 class="section-heading" id="research-9-accepted-papers">
-<picture><source media="(max-width: 600px)" srcset="./assets/profile/headings/research-9-accepted-papers-mobile.svg" /><img src="./assets/profile/headings/research-9-accepted-papers.svg" width="100%" alt="Research — 9 accepted papers" /></picture>
+<!-- heading:research-11-accepted-papers:start -->
+<a name="research-11-accepted-papers"></a>
+<h3 class="section-heading" id="research-11-accepted-papers">
+<picture><source media="(max-width: 600px)" srcset="./assets/profile/headings/research-11-accepted-papers-mobile.svg" /><img src="./assets/profile/headings/research-11-accepted-papers.svg" width="100%" alt="Research: 11 accepted or published papers" /></picture>
 </h3>
-<!-- heading:research-9-accepted-papers:end -->
+<!-- heading:research-11-accepted-papers:end -->
 
 My research focuses on **trustworthy AI agents, grounded generation, evaluation, and developer tooling**. I connect research questions to working software, explicit checks, and reproducible artifacts.
 
-All nine accepted papers are listed below. Published work links to the publisher record; AgentTrustCI and ToolContractGate link to their public arXiv manuscripts.
+These 11 accepted or published papers are listed below. Seven are published; four are accepted and awaiting proceedings publication. Published work links to the publisher record; AgentTrustCI and ToolContractGate link to their public arXiv manuscripts.
 
 <!-- research:start -->
-<p><a href="https://dl.acm.org/doi/10.1145/3837729.3840479"><picture><source media="(max-width: 600px)" srcset="./assets/profile/research/paper-01-mobile.svg" /><img src="./assets/profile/research/paper-01.svg" width="100%" alt="HeapLens — JVM developer tooling. IDE-integrated heap analysis, source bridging, and assisted diagnosis. SPLASH 2026 · Companion · Tool Demonstrations. Published. Read paper." /></picture></a></p>
+<p><a href="https://conf.researchr.org/track/icse-2027/icse-2027-seip"><picture><source media="(max-width: 600px)" srcset="./assets/profile/research/paper-01-mobile.svg" /><img src="./assets/profile/research/paper-01.svg" width="100%" alt="ICSE 2027 · HeapLens. Reusing the Engine, Reengineering the Integration: Lessons from a Heap Analyzer. Accepted. Lessons from reusing HeapLens&#x27;s Rust heap-analysis engine across editors and command-line/browser interfaces, including resource trade-offs and independent correctness checks." /></picture></a></p>
 
-<p><a href="https://arxiv.org/abs/2611.06674"><picture><source media="(max-width: 600px)" srcset="./assets/profile/research/paper-02-mobile.svg" /><img src="./assets/profile/research/paper-02.svg" width="100%" alt="AgentTrustCI — Agent assurance. Policy, grounding, and tool-trajectory regression tests for Java agents. IEEE ICCA 2026 · Industrial Track. Accepted. Read paper." /></picture></a></p>
+<p><a href="https://www.taimma-conf.org/"><picture><source media="(max-width: 600px)" srcset="./assets/profile/research/paper-02-mobile.svg" /><img src="./assets/profile/research/paper-02.svg" width="100%" alt="TAIMMA 2027 · IncidentLens. IncidentLens: How Case Selection Affects Probability Calibration. Accepted. Studies how case selection changes probability-calibration results in event-log forecasting, including when unadjusted forecasts perform better." /></picture></a></p>
 
-<p><a href="https://arxiv.org/abs/2610.33108"><picture><source media="(max-width: 600px)" srcset="./assets/profile/research/paper-03-mobile.svg" /><img src="./assets/profile/research/paper-03.svg" width="100%" alt="ToolContractGate — Tool contracts. Versioned contracts for drift-safe agent tool invocation. IEEE ICCA 2026 · Industrial Track. Accepted. Read paper." /></picture></a></p>
+<p><a href="https://dl.acm.org/doi/10.1145/3837729.3840479"><picture><source media="(max-width: 600px)" srcset="./assets/profile/research/paper-03-mobile.svg" /><img src="./assets/profile/research/paper-03.svg" width="100%" alt="SPLASH / ISSTA 2026 · HeapLens. HeapLens: An IDE-Integrated Tool for Heap Dump Analysis with In-Editor Source Bridging and LLM-Assisted Diagnosis. Published. IDE-integrated heap analysis, source bridging, and assisted diagnosis" /></picture></a></p>
 
-<p><a href="https://aclanthology.org/2026.groundlm-1.79/"><picture><source media="(max-width: 600px)" srcset="./assets/profile/research/paper-04-mobile.svg" /><img src="./assets/profile/research/paper-04.svg" width="100%" alt="ScamShield / SMS audit — SMS evaluation. Policy-aligned evaluation of false positives in Indian financial SMS. EMNLP 2026 · GroundLM workshop. Published. Read paper." /></picture></a></p>
+<p><a href="https://arxiv.org/abs/2611.06674"><picture><source media="(max-width: 600px)" srcset="./assets/profile/research/paper-04-mobile.svg" /><img src="./assets/profile/research/paper-04.svg" width="100%" alt="IEEE ICCA 2026 · AgentTrustCI. AgentTrustCI: Build-Time Policy, Grounding, and Trajectory Tests for Java LLM Agents. Accepted. Policy, grounding, and tool-trajectory regression tests for Java agents" /></picture></a></p>
 
-<p><a href="https://aclanthology.org/2026.groundlm-1.78/"><picture><source media="(max-width: 600px)" srcset="./assets/profile/research/paper-05-mobile.svg" /><img src="./assets/profile/research/paper-05.svg" width="100%" alt="SlideSherlock — Grounded narration. Evidence-indexed narration with heuristic checks and template fallback. EMNLP 2026 · GroundLM workshop. Published. Read paper." /></picture></a></p>
+<p><a href="https://arxiv.org/abs/2610.33108"><picture><source media="(max-width: 600px)" srcset="./assets/profile/research/paper-05-mobile.svg" /><img src="./assets/profile/research/paper-05.svg" width="100%" alt="IEEE ICCA 2026 · ToolContractGate. ToolContractGate: Versioned Trusted Contracts for Drift-Safe Agent Tool Invocation. Accepted. Versioned contracts for drift-safe agent tool invocation" /></picture></a></p>
 
-<p><a href="https://aclanthology.org/2026.groundlm-1.5/"><picture><source media="(max-width: 600px)" srcset="./assets/profile/research/paper-06-mobile.svg" /><img src="./assets/profile/research/paper-06.svg" width="100%" alt="VERITYGATE — Faithfulness. Schema-level faithfulness checks over structured evidence. EMNLP 2026 · GroundLM workshop. Published. Read paper." /></picture></a></p>
+<p><a href="https://aclanthology.org/2026.groundlm-1.79/"><picture><source media="(max-width: 600px)" srcset="./assets/profile/research/paper-06-mobile.svg" /><img src="./assets/profile/research/paper-06.svg" width="100%" alt="EMNLP 2026 · GroundLM · ScamShield / SMS audit. Default Zero-Shot LLM APIs Over-Flag Indian Financial SMS: A Policy-Aligned Benchmark and Template-Level Pre-Deployment Audit. Published. Policy-aligned evaluation of false positives in Indian financial SMS" /></picture></a></p>
 
-<p><a href="https://aclanthology.org/2026.groundlm-1.86/"><picture><source media="(max-width: 600px)" srcset="./assets/profile/research/paper-07-mobile.svg" /><img src="./assets/profile/research/paper-07.svg" width="100%" alt="TRACE — Evidence retrieval. Target-aware retrieval and contract-constrained extraction for LitTraceQA. EMNLP 2026 · GroundLM workshop · Shared task. Published. Read paper." /></picture></a></p>
+<p><a href="https://aclanthology.org/2026.groundlm-1.78/"><picture><source media="(max-width: 600px)" srcset="./assets/profile/research/paper-07-mobile.svg" /><img src="./assets/profile/research/paper-07.svg" width="100%" alt="EMNLP 2026 · GroundLM · SlideSherlock. Evidence-Indexed Slide Narration With Heuristic Checks and Template Fallback. Published. Evidence-indexed narration with heuristic checks and template fallback" /></picture></a></p>
 
-<p><a href="https://aclanthology.org/2026.docinsights-1.32/"><picture><source media="(max-width: 600px)" srcset="./assets/profile/research/paper-08-mobile.svg" /><img src="./assets/profile/research/paper-08.svg" width="100%" alt="EVICALC — Document reasoning. Evidence extraction and arithmetic for the DocSem shared task. EMNLP 2026 · DocInsights workshop · Shared task. Published. Read paper." /></picture></a></p>
+<p><a href="https://aclanthology.org/2026.groundlm-1.5/"><picture><source media="(max-width: 600px)" srcset="./assets/profile/research/paper-08-mobile.svg" /><img src="./assets/profile/research/paper-08.svg" width="100%" alt="EMNLP 2026 · GroundLM · VERITYGATE. VERITYGATE: A Four-Gate Schema-Level Faithfulness Framework and Paired Benchmark for Grounded LLM Narrations over Structured Evidence. Published. Schema-level faithfulness checks over structured evidence" /></picture></a></p>
 
-<p><a href="https://conferences.computer.org/ictaipub26/pdfs/4880-1wRFtuxgVBHgn8UZdUtTn4/488001a271/488001a271.pdf"><picture><source media="(max-width: 600px)" srcset="./assets/profile/research/paper-09-mobile.svg" /><img src="./assets/profile/research/paper-09.svg" width="100%" alt="RouteGuard — Selective classification. Cost-aware abstention for LLM-based IT ticket classification. IEEE ICTAI 2026 · Full paper. Published. Read paper." /></picture></a></p>
+<p><a href="https://aclanthology.org/2026.groundlm-1.86/"><picture><source media="(max-width: 600px)" srcset="./assets/profile/research/paper-09-mobile.svg" /><img src="./assets/profile/research/paper-09.svg" width="100%" alt="EMNLP 2026 · GroundLM · TRACE. TRACE: Target-Aware Retrieval, Attributed Evidence, and Contract-Constrained Extraction for LitTraceQA. Published. Target-aware retrieval and contract-constrained extraction for LitTraceQA" /></picture></a></p>
+
+<p><a href="https://aclanthology.org/2026.docinsights-1.32/"><picture><source media="(max-width: 600px)" srcset="./assets/profile/research/paper-10-mobile.svg" /><img src="./assets/profile/research/paper-10.svg" width="100%" alt="EMNLP 2026 · DocInsights · EVICALC. Evidence First, Arithmetic Second: A System Report and Failure Analysis for DOCSEM. Published. Evidence extraction and arithmetic for the DocSem shared task" /></picture></a></p>
+
+<p><a href="https://conferences.computer.org/ictaipub26/pdfs/4880-1wRFtuxgVBHgn8UZdUtTn4/488001a271/488001a271.pdf"><picture><source media="(max-width: 600px)" srcset="./assets/profile/research/paper-11-mobile.svg" /><img src="./assets/profile/research/paper-11.svg" width="100%" alt="IEEE ICTAI 2026 · RouteGuard. Cost-Aware Abstention for LLM-Based IT Ticket Classification. Published. Cost-aware abstention for LLM-based IT ticket classification" /></picture></a></p>
 <!-- research:end -->
 
 [Research on my website](https://www.guptasachinn.com/highlights) · [Google Scholar](https://scholar.google.com/citations?user=sVZi4aoAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0009-7422-4967)

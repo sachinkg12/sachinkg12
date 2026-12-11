@@ -4,12 +4,13 @@ GitHub's h3 elements have no mandatory underline. Named anchors preserve the
 existing section links; the heading lettering is outlined for consistent fonts.
 """
 from html import escape
-import re
+import re,json
 from profile_graphics import ROOT, text, rect, measure, save, WHITE, INK
 
+PAPER_COUNT = len(json.loads((ROOT/'assets/profile/papers.json').read_text())['papers'])
 HEADINGS = [
     ('engineering-technical-leadership','Engineering','& technical leadership','Engineering & technical leadership'),
-    ('research-9-accepted-papers','Research','— 9 accepted papers','Research — 9 accepted papers'),
+    (f'research-{PAPER_COUNT}-accepted-papers','Research',f'· {PAPER_COUNT} papers',f'Research: {PAPER_COUNT} accepted or published papers'),
     ('speaking-sessions','Speaking','& sessions','Speaking & sessions'),
     ('my-website-guptasachinn-com','Websites','& writing','Websites & writing'),
     ('open-source-work','Open-source','work','Open-source work'),

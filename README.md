@@ -58,7 +58,7 @@ These 11 accepted or published papers are listed below. Seven are published; fou
 
 <p><a href="https://arxiv.org/abs/2610.33108"><picture><source media="(max-width: 600px)" srcset="./assets/profile/research/paper-05-mobile.svg" /><img src="./assets/profile/research/paper-05.svg" width="100%" alt="IEEE ICCA 2026 · ToolContractGate. ToolContractGate: Versioned Trusted Contracts for Drift-Safe Agent Tool Invocation. Accepted. Versioned contracts for drift-safe agent tool invocation" /></picture></a></p>
 
-<p><a href="https://aclanthology.org/2026.groundlm-1.79/"><picture><source media="(max-width: 600px)" srcset="./assets/profile/research/paper-06-mobile.svg" /><img src="./assets/profile/research/paper-06.svg" width="100%" alt="EMNLP 2026 · GroundLM · ScamShield / SMS audit. Default Zero-Shot LLM APIs Over-Flag Indian Financial SMS: A Policy-Aligned Benchmark and Template-Level Pre-Deployment Audit. Published. Policy-aligned evaluation of false positives in Indian financial SMS" /></picture></a></p>
+<p><a href="https://aclanthology.org/2026.groundlm-1.79/"><picture><source media="(max-width: 600px)" srcset="./assets/profile/research/paper-06-mobile.svg" /><img src="./assets/profile/research/paper-06.svg" width="100%" alt="EMNLP 2026 · GroundLM · ScamShield. Default Zero-Shot LLM APIs Over-Flag Indian Financial SMS: A Policy-Aligned Benchmark and Template-Level Pre-Deployment Audit. Published. Policy-aligned evaluation of false positives in Indian financial SMS" /></picture></a></p>
 
 <p><a href="https://aclanthology.org/2026.groundlm-1.78/"><picture><source media="(max-width: 600px)" srcset="./assets/profile/research/paper-07-mobile.svg" /><img src="./assets/profile/research/paper-07.svg" width="100%" alt="EMNLP 2026 · GroundLM · SlideSherlock. Evidence-Indexed Slide Narration With Heuristic Checks and Template Fallback. Published. Evidence-indexed narration with heuristic checks and template fallback" /></picture></a></p>
 
@@ -165,9 +165,21 @@ I build tools around the same questions I encounter in engineering and research:
 </h3>
 <!-- heading:reviewing-research-service:end -->
 
-I contribute as a research reviewer, Area Chair, and artifact evaluator. Selected roles, with the conference and workshop scope stated explicitly:
+I contribute as a research reviewer, Area Chair, session chair, and artifact evaluator. Selected roles, with the conference and workshop scope stated explicitly:
 
 <!-- reviewing:start -->
+### IEEE BigData 2026
+
+Session chair · Scheduled 16 December 2026
+
+**Session Chair** · Scheduled to chair two main-conference technical sessions in Phoenix, covering seven presentations on language-model systems, agent-based data processing, and data management methods. Responsibilities include introducing speakers, keeping presentations on schedule, and moderating questions and discussion.
+
+**D2S1: Language Models, Agents and Retrieval 4** · 10:30–12:00 MST · Phoenix B
+
+**D2S8: Data Management and Infrastructure 4** · 14:30–15:30 MST · Alhambra
+
+[Official conference program](https://bigdataieee.org/BigData2026/assets/docs/ieee-bigdata-2026-program-schedule.pdf?v=20261202-02#page=36).
+
 ### NeurIPS 2026
 
 Workshop service

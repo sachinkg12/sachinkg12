@@ -1,5 +1,10 @@
 [
   {
+    "venue": "IEEE BigData 2026",
+    "scope": "Session chair · Scheduled 16 December 2026",
+    "body": "**Session Chair** · Scheduled to chair two main-conference technical sessions in Phoenix, covering seven presentations on language-model systems, agent-based data processing, and data management methods. Responsibilities include introducing speakers, keeping presentations on schedule, and moderating questions and discussion.<br><br>**D2S1: Language Models, Agents and Retrieval 4** · 10:30–12:00 MST · Phoenix B<br><br>**D2S8: Data Management and Infrastructure 4** · 14:30–15:30 MST · Alhambra<br><br>[Official conference program](https://bigdataieee.org/BigData2026/assets/docs/ieee-bigdata-2026-program-schedule.pdf?v=20261202-02#page=36)."
+  },
+  {
     "venue": "NeurIPS 2026",
     "scope": "Workshop service",
     "body": "<img src=\"./assets/profile/tables/badge-reviewer.svg\" width=\"100\" height=\"24\" alt=\"Reviewer\" /><br>Workshop reviewer for [Agents in the Wild](https://agentwild-workshop.github.io/neurips2026/), [Global South AI](https://sites.google.com/view/globalsouthai-neurips26/home), and [VLM4RWD](https://vlm4rwd.github.io/)."

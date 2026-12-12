@@ -96,7 +96,7 @@
       ]
     },
     {
-      "name": "ScamShield / SMS audit",
+      "name": "ScamShield",
       "title": "Default Zero-Shot LLM APIs Over-Flag Indian Financial SMS: A Policy-Aligned Benchmark and Template-Level Pre-Deployment Audit",
       "venue": "GroundLM 2026 \u00b7 EMNLP 2026 workshop",
       "track": "Research paper \u00b7 GroundLM workshop proceedings",
@@ -108,7 +108,7 @@
       "display_venue": "EMNLP 2026",
       "display_track": "GroundLM workshop",
       "banner_venue": "EMNLP 2026 \u00b7 GroundLM",
-      "banner_project": "ScamShield / SMS audit",
+      "banner_project": "ScamShield",
       "banner_logos": [
         "assets/profile/venues/emnlp_logo.png",
         "assets/profile/venues/groundlm_logo.png"

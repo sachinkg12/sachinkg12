@@ -125,6 +125,8 @@ Topics I cover include:
 
 [Explore my website](https://www.guptasachinn.com/) · [Read on Medium](https://medium.com/@sachinkg12)
 
+**[Ask about Sachin](https://www.guptasachinn.com/?guide=1)** · Ask the portfolio guide about my projects, papers, talks, and mentoring.
+
 <!-- heading:open-source-work:start -->
 <a name="open-source-work"></a>
 <h3 class="section-heading" id="open-source-work">

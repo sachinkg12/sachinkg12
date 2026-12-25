@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-24",
-  "vscode_downloads": 15335,
-  "vscode_installs": 2518,
-  "openvsx_downloads": 14110,
-  "jetbrains_downloads": 79,
+  "as_of": "2026-12-25",
+  "vscode_downloads": 15451,
+  "vscode_installs": 2522,
+  "openvsx_downloads": 14116,
+  "jetbrains_downloads": 81,
   "sources": {
     "vscode": "https://marketplace.visualstudio.com/items?itemName=guptasachinn.heaplens",
     "openvsx": "https://open-vsx.org/extension/guptasachinn/heaplens",
